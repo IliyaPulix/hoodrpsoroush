@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HOOD RP — Editorial Clean</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;700;900&display=swap" rel="stylesheet">
+<style>
+  :root { --ink:#0b1a2b; --muted:#6b7d90; --rule:#d8e2ec; --accent:#2f7ce0; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #fbfdff; color: var(--ink);
+    font-family: Vazirmatn, "Segoe UI", Tahoma, sans-serif; }
+  .wrap { width: min(1080px, calc(100% - 48px)); margin: 0 auto; }
+
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 16px;
+    padding: 26px 0; border-bottom: 1px solid var(--rule); }
+  .brand { font-weight: 900; letter-spacing: -0.4px; font-size: 19px; }
+  .brand span { color: var(--accent); }
+  nav { display: flex; gap: 22px; }
+  nav a { text-decoration: none; color: var(--muted); font-size: 14px; }
+  nav a:hover { color: var(--ink); }
+  .mini { font-size: 12.5px; color: var(--muted); letter-spacing: .5px; }
+
+  .hero { padding: 54px 0 40px; display: grid; grid-template-columns: 1.35fr .65fr; gap: 48px; align-items: start; }
+  h1 { margin: 0; font-size: clamp(38px, 5.6vw, 76px); line-height: 1.02; letter-spacing: -2.5px; font-weight: 900; }
+  h1 i { font-style: normal; color: var(--accent); }
+  .lead { margin: 22px 0 0; max-width: 52ch; color: var(--muted); font-size: 16px; line-height: 2; font-weight: 300; }
+  .actions { display: flex; gap: 26px; margin-top: 30px; align-items: center; flex-wrap: wrap; }
+  .cta { text-decoration: none; color: #fff; background: var(--ink); padding: 14px 26px; border-radius: 4px;
+    font-size: 14.5px; font-weight: 700; }
+  .cta:hover { background: var(--accent); }
+  .link { text-decoration: none; color: var(--ink); font-size: 14.5px; font-weight: 700;
+    border-bottom: 2px solid var(--accent); padding-bottom: 3px; }
+
+  .facts { border-top: 1px solid var(--ink); padding-top: 16px; }
+  .fact { display: flex; justify-content: space-between; gap: 12px; padding: 11px 0; border-bottom: 1px solid var(--rule);
+    font-size: 13.5px; color: var(--muted); }
+  .fact b { color: var(--ink); font-weight: 700; }
+
+  .list { border-top: 1px solid var(--rule); padding: 34px 0 64px; }
+  .item { display: grid; grid-template-columns: 64px 1fr 1.1fr; gap: 24px; padding: 24px 0; border-bottom: 1px solid var(--rule); }
+  .item .n { font-size: 13px; color: var(--accent); font-weight: 700; letter-spacing: 1px; }
+  .item h3 { margin: 0; font-size: 19px; font-weight: 700; letter-spacing: -0.4px; }
+  .item p { margin: 0; color: var(--muted); font-size: 14px; line-height: 1.9; font-weight: 300; }
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 44px; }
+    nav { display: none; }
+    .item { grid-template-columns: 40px 1fr; }
+    .item p { grid-column: 2; }
+  }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <div class="brand">HOOD<span> RP</span></div>
+    <nav><a href="#">خانه</a><a href="#">فروشگاه</a><a href="#">تیکت</a><a href="#">قوانین</a></nav>
+    <span class="mini">GTA V · ROLEPLAY · 2026</span>
+  </header>
+
+  <section class="hero">
+    <div>
+      <h1>شهر،<br>داستان، <i>تو.</i></h1>
+      <p class="lead">HOOD RP جایی است که اقتصاد واقعی، شغل آزاد و نقش‌آفرینی جدی به هم می‌رسند. بدون پکیج پول‌محور، بدون ادمین غایب.</p>
+      <div class="actions">
+        <a class="cta" href="#">ورود به سرور</a>
+        <a class="link" href="#">مشاهدهٔ فروشگاه ←</a>
+      </div>
+    </div>
+
+    <div class="facts">
+      <div class="fact"><span>بازیکن آنلاین</span><b>64 / 64</b></div>
+      <div class="fact"><span>آپ‌تایم</span><b>24/7</b></div>
+      <div class="fact"><span>پاسخ تیکت</span><b>۲۸ دقیقه</b></div>
+      <div class="fact"><span>آدرس</span><b>hoodrp.gg</b></div>
+    </div>
+  </section>
+
+  <section class="list">
+    <div class="item">
+      <span class="n">01</span>
+      <h3>اقتصاد متعادل</h3>
+      <p>قیمت آیتم‌ها و درآمد شغل‌ها هر هفته بازبینی می‌شود تا پول ارزش خودش را نگه دارد.</p>
+    </div>
+    <div class="item">
+      <span class="n">02</span>
+      <h3>استاف پاسخگو</h3>
+      <p>هر گزارش با شواهد بررسی می‌شود؛ میانگین پاسخ تیکت زیر سی دقیقه است.</p>
+    </div>
+    <div class="item">
+      <span class="n">03</span>
+      <h3>آپدیت هفتگی</h3>
+      <p>ماشین، مپ و سیستم‌های جدید هر هفته؛ اولویت با پیشنهاد بازیکن‌ها.</p>
+    </div>
+  </section>
+</div>
+</body>
+</html>
