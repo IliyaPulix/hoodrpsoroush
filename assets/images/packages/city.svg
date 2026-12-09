@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" fill="none">
+  <defs>
+    <linearGradient id="pk-c" x1="8" y1="8" x2="72" y2="72" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#4B9DFF" stop-opacity="0.42"/>
+      <stop offset="100%" stop-color="#2F80ED" stop-opacity="0.14"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="72" height="72" rx="20" fill="url(#pk-c)" stroke="#8FD3FF" stroke-width="1.75"/>
+  <path d="M22 56V32L32 26V56M32 56V22L48 18V56M48 56V30L58 34V56" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M18 56H62" stroke="#8FD3FF" stroke-width="2.2" stroke-linecap="round"/>
+  <rect x="37" y="27" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+  <rect x="42" y="27" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+  <rect x="37" y="34" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+  <rect x="42" y="34" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+  <rect x="37" y="41" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+  <rect x="42" y="41" width="3" height="3" rx="0.5" fill="#A6E1FF"/>
+</svg>

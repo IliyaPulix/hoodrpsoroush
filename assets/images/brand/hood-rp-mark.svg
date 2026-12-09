@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none" role="img" aria-label="نشان HOOD RP">
+  <defs>
+    <linearGradient id="hood-shield" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14355B"/>
+      <stop offset="100%" stop-color="#071426"/>
+    </linearGradient>
+    <linearGradient id="hood-accent" x1="12" y1="8" x2="54" y2="56" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#A6E1FF"/>
+      <stop offset="48%" stop-color="#4B9DFF"/>
+      <stop offset="100%" stop-color="#2F80ED"/>
+    </linearGradient>
+  </defs>
+  <path d="M32 4L56 15V34.5C56 47.4 45.8 56.2 32 60C18.2 56.2 8 47.4 8 34.5V15L32 4Z" fill="url(#hood-shield)" stroke="url(#hood-accent)" stroke-width="2.5"/>
+  <path d="M32 9.5L51 18.2V34C51 44.3 42.8 51.3 32 54.6C21.2 51.3 13 44.3 13 34V18.2L32 9.5Z" stroke="#8FD3FF" stroke-opacity="0.26" stroke-width="1"/>
+  <path d="M21 20H27V30.5H37V20H43V44H37V35.5H27V44H21V20Z" fill="#FFFFFF"/>
+  <path d="M27 30.5H37V35.5H27V30.5Z" fill="url(#hood-accent)"/>
+  <rect x="29.5" y="14" width="5" height="3" rx="1" fill="#8FD3FF"/>
+</svg>
